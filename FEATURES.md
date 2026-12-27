@@ -97,7 +97,7 @@ can see or use updates this file in the same PR (see "Keeping this file true").
 ## 8. Known limits and gaps
 - *Planned*: no automatic check that the scopes on the policy page match the app's code (README).
 - The Google connection the pages describe was recorded as "built, not connected" in the README on 2026-11-10.
-- No license file.
+- All rights reserved (LICENSE).
 - Pages serves the repo root, so any root file, including this one and the README, is reachable at a public address
   on the same site.
 
