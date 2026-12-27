@@ -139,7 +139,7 @@ once, and active time merges overlapping intervals of transcript events at most 
   completes the Google Cloud setup in its `docs/CONNECT-GOOGLE.md` and runs `npm run google:connect`.
 - **Keeping the policy true is a manual step.** Nothing automatically compares the scopes listed here with the code.
   A check in The Constellation's test suite that reads this page would close that gap.
-- **No license file.** The repository is public so that Pages can serve it; that doesn't grant reuse rights.
+- **All rights reserved** (see [LICENSE](LICENSE)). The repository is public so that Pages can serve it; that doesn't grant reuse rights.
 
 ## Repository map
 
